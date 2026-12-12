@@ -18,6 +18,9 @@ export function detectPublicSiteUrl(): string | null {
   const render = process.env.RENDER_EXTERNAL_URL?.trim();
   if (render) return render.replace(/\/+$/, "");
 
+  const netlify = process.env.URL?.trim();
+  if (process.env.NETLIFY && netlify) return netlify.replace(/\/+$/, "");
+
   return null;
 }
 
@@ -33,6 +36,7 @@ export function isPublicDeployment(): boolean {
     process.env.NEXT_PUBLIC_SITE_URL ||
       process.env.VERCEL ||
       process.env.RAILWAY_ENVIRONMENT ||
-      process.env.RENDER,
+      process.env.RENDER ||
+      process.env.NETLIFY,
   );
 }
