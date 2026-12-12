@@ -286,8 +286,9 @@ export default async function HomePage() {
       {/* Newsletter CTA */}
       {home.newsletterSection.enabled && (
         <section id="newsletter" className="mx-auto max-w-6xl scroll-mt-24 px-6 pb-20">
-          <div className="pattern-geo relative overflow-hidden rounded-3xl bg-gradient-to-br from-teal-800 to-teal-700 p-10 text-white md:p-14">
-            <div className="grid gap-8 md:grid-cols-2 md:items-center">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-teal-800 to-teal-700 p-10 text-white md:p-14">
+            <div className="pattern-geo absolute inset-0 opacity-70" />
+            <div className="relative grid gap-8 md:grid-cols-2 md:items-center">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-300">
                   {home.newsletterSection.eyebrow}
