@@ -153,7 +153,11 @@ function hydratePost(
     tags: [...(entry.tags ?? [])].filter(Boolean),
     coverTheme: entry.cover.theme || "teal",
     coverEmoji: entry.cover.emoji || "📰",
-    coverImage: entry.cover.image || sanitizeHttpUrl(entry.cover.imageUrl),
+    coverImage: entry.cover.image
+      ? entry.cover.image.startsWith("/") || entry.cover.image.startsWith("http")
+        ? entry.cover.image
+        : `/images/posts/${entry.cover.image}`
+      : sanitizeHttpUrl(entry.cover.imageUrl),
     coverImageAlt: entry.cover.imageAlt || entry.title,
     isSponsored: sponsored,
     sponsorLabel: sponsorVal?.label?.trim() || "Partner Content",
