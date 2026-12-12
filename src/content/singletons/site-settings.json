@@ -1,0 +1,29 @@
+{
+  "siteName": "Khaleej Journal",
+  "logoMonogram": "KJ",
+  "tagline": "UAE guides & stories",
+  "seo": {
+    "defaultTitle": "Khaleej Journal | Guides & Stories from the UAE",
+    "titleTemplate": "%s | Khaleej Journal",
+    "defaultDescription": "Practical guides and everyday insights on UAE business, tax, property, visas, careers, lifestyle and travel across all seven emirates.",
+    "locale": "en_AE",
+    "defaultOgImageUrl": "https://images.pexels.com/photos/10518326/pexels-photo-10518326.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200",
+    "defaultOgImageAlt": "Dubai skyline at dusk — Khaleej Journal",
+    "twitterHandle": "",
+    "googleAnalyticsId": ""
+  },
+  "announcementBar": {
+    "enabled": false,
+    "text": "New 2026 UAE Golden Visa & Corporate Tax guides are now live.",
+    "linkLabel": "Read now",
+    "linkHref": "/blog",
+    "style": "gold"
+  },
+  "socialLinks": [],
+  "theme": {
+    "primaryColor": "#0e6b69",
+    "primaryDarkColor": "#0b4f4e",
+    "accentColor": "#c9a24b",
+    "accentLightColor": "#ecd9a5"
+  }
+}

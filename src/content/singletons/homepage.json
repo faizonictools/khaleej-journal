@@ -1,0 +1,65 @@
+{
+  "hero": {
+    "eyebrow": "Independent UAE journal",
+    "headline": "The UAE, explained by the people who",
+    "headlineHighlight": "live and build here.",
+    "subtitle": "Clear, practical guides on corporate tax, Golden Visas, property, careers, culture and weekend travel — written for residents, newcomers and founders across the Emirates.",
+    "backgroundImageUrl": "https://images.pexels.com/photos/10518326/pexels-photo-10518326.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=1600",
+    "backgroundImageAlt": "Dubai skyline at dusk",
+    "primaryCtaLabel": "Explore articles",
+    "primaryCtaHref": "/blog",
+    "secondaryCtaLabel": "Browse topics",
+    "secondaryCtaHref": "#topics",
+    "popularBoxEnabled": true,
+    "popularBoxTitle": "Popular right now",
+    "popularBoxCount": 3,
+    "useLiveStats": true,
+    "stats": [
+      {
+        "value": "16+",
+        "label": "Guides"
+      },
+      {
+        "value": "7",
+        "label": "Topics"
+      },
+      {
+        "value": "7",
+        "label": "Emirates"
+      }
+    ]
+  },
+  "featuredSection": {
+    "enabled": true,
+    "eyebrow": "Featured",
+    "heading": "Editor’s pick this week",
+    "defaultBadge": "Featured Guide"
+  },
+  "latestSection": {
+    "enabled": true,
+    "eyebrow": "Latest",
+    "heading": "Fresh from the journal",
+    "viewAllLabel": "All articles →",
+    "count": 6
+  },
+  "trendingSection": {
+    "enabled": true,
+    "eyebrow": "Trending",
+    "heading": "Most read guides",
+    "viewAllLabel": "See all →",
+    "count": 4
+  },
+  "topicsSection": {
+    "enabled": true,
+    "eyebrow": "Topics",
+    "heading": "Browse by what matters to you"
+  },
+  "newsletterSection": {
+    "enabled": true,
+    "eyebrow": "Weekly digest",
+    "heading": "Stay informed across the Emirates",
+    "description": "One short email every Sunday with our newest UAE guides, practical explainers and weekend ideas. No spam, unsubscribe anytime.",
+    "placeholder": "Enter your email address",
+    "buttonLabel": "Join the digest"
+  }
+}

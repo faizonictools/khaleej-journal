@@ -1,0 +1,36 @@
+{
+  "eyebrow": "About us",
+  "heading": "Practical, plain-English writing about life in the UAE.",
+  "intro": "Khaleej Journal is an independent informational blog built for residents, newcomers, founders and curious travellers across all seven emirates. Our goal is simple: turn complex local topics — from visas and corporate tax to renting, commuting and weekend escapes — into clear, dependable guides anyone can read.",
+  "pillars": [
+    {
+      "emoji": "🧭",
+      "title": "Clear & practical",
+      "description": "No fluff or jargon. Every guide focuses on the steps, documents and real-world trade-offs readers actually need."
+    },
+    {
+      "emoji": "🇦🇪",
+      "title": "Rooted in the Emirates",
+      "description": "We write with Dubai, Abu Dhabi, Sharjah and the northern emirates in mind, reflecting how daily life really works here."
+    },
+    {
+      "emoji": "📖",
+      "title": "Open to everyone",
+      "description": "Every article in our library is open to browse, search and share — whether you are moving next month or have lived here for a decade."
+    }
+  ],
+  "topicsEyebrow": "What we cover",
+  "topicsHeading": "Seven core beats",
+  "contributorsEyebrow": "Contributors",
+  "contributorsHeading": "Meet the writers",
+  "cta": {
+    "heading": "Have a story idea or feedback?",
+    "description": "We welcome reader questions, corrections, contributor pitches and general collaboration inquiries.",
+    "buttonLabel": "Get in touch →",
+    "buttonHref": "/contact",
+    "showNewsletter": true,
+    "newsletterLabel": "Weekly digest"
+  },
+  "seoTitle": "About",
+  "seoDescription": "About Khaleej Journal — an independent informational blog covering life, business and travel in the UAE."
+}

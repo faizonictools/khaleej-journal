@@ -1,0 +1,28 @@
+{
+  "eyebrow": "Articles",
+  "heading": "The Khaleej Journal library",
+  "subtitle": "In-depth guides, practical checklists and local stories covering life, work and business across the UAE.",
+  "searchPlaceholder": "Search articles, e.g. visa, VAT, Dubai",
+  "searchButtonLabel": "Search",
+  "emptyTitle": "No articles found",
+  "emptyDescription": "Try a different keyword or browse all topics.",
+  "clearFiltersLabel": "Clear filters",
+  "articleSettings": {
+    "showShareBar": true,
+    "shareLabel": "Share",
+    "showAuthorBio": true,
+    "showTags": true,
+    "relatedHeading": "Keep reading",
+    "backToAllLabel": "← Back to all articles"
+  },
+  "inlineNewsletter": {
+    "enabled": true,
+    "eyebrow": "Weekly digest",
+    "heading": "Enjoyed this guide?",
+    "description": "Get our newest UAE articles, checklists and local tips delivered once a week.",
+    "placeholder": "Enter your email address",
+    "buttonLabel": "Join the digest"
+  },
+  "seoTitle": "Articles",
+  "seoDescription": "Practical guides and stories on UAE business, tax, property, visas, careers, lifestyle and travel."
+}

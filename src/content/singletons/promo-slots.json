@@ -1,0 +1,34 @@
+{
+  "homepageBanner": {
+    "enabled": false,
+    "badge": "Featured Partner",
+    "title": "",
+    "description": "",
+    "ctaLabel": "Learn more",
+    "sponsored": true
+  },
+  "blogIndexBanner": {
+    "enabled": false,
+    "badge": "Featured Partner",
+    "title": "",
+    "description": "",
+    "ctaLabel": "Learn more",
+    "sponsored": true
+  },
+  "articleTopBanner": {
+    "enabled": false,
+    "badge": "Featured Partner",
+    "title": "",
+    "description": "",
+    "ctaLabel": "Learn more",
+    "sponsored": true
+  },
+  "articleBottomBanner": {
+    "enabled": false,
+    "badge": "Featured Partner",
+    "title": "",
+    "description": "",
+    "ctaLabel": "Learn more",
+    "sponsored": true
+  }
+}

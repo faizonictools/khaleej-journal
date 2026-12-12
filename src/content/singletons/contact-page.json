@@ -1,0 +1,40 @@
+{
+  "eyebrow": "Contact",
+  "heading": "Get in touch with our desk",
+  "intro": "Questions about an article, a correction, a topic you would like us to cover, or an editorial collaboration? Send us a note and our team will reply as soon as possible.",
+  "infoCards": [
+    {
+      "eyebrow": "Editorial & tips",
+      "description": "Spotted an outdated rule or have a UAE guide you want to read next? Let us know."
+    },
+    {
+      "eyebrow": "Contribute & collaborate",
+      "description": "Practitioners, writers and organisations can share article ideas or partnership inquiries using the form."
+    }
+  ],
+  "locationLabel": "Location",
+  "locationText": "Dubai & Abu Dhabi, United Arab Emirates",
+  "contactEmail": "hello@khaleejjournal.ae",
+  "inquiryTopics": [
+    {
+      "value": "general",
+      "label": "General question"
+    },
+    {
+      "value": "editorial",
+      "label": "Editorial feedback or correction"
+    },
+    {
+      "value": "guest-post",
+      "label": "Contribute an article"
+    },
+    {
+      "value": "partnership",
+      "label": "Business or collaboration inquiry"
+    }
+  ],
+  "submitLabel": "Send message",
+  "successMessage": "Thank you for reaching out. Our editorial team has received your message.",
+  "seoTitle": "Contact",
+  "seoDescription": "Reach the Khaleej Journal editorial team with questions, feedback, story tips or collaboration inquiries."
+}

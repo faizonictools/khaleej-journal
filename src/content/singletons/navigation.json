@@ -1,0 +1,78 @@
+{
+  "headerLinks": [
+    {
+      "label": "Articles",
+      "href": "/blog",
+      "visibility": "always"
+    },
+    {
+      "label": "Business",
+      "href": "/blog?category=business",
+      "visibility": "md"
+    },
+    {
+      "label": "Visas",
+      "href": "/blog?category=visas",
+      "visibility": "md"
+    },
+    {
+      "label": "Lifestyle",
+      "href": "/blog?category=lifestyle",
+      "visibility": "lg"
+    },
+    {
+      "label": "About",
+      "href": "/about",
+      "visibility": "always"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact",
+      "visibility": "always"
+    }
+  ],
+  "headerCta": {
+    "enabled": true,
+    "label": "Newsletter",
+    "href": "/#newsletter"
+  },
+  "footer": {
+    "description": "An independent informational blog covering life, work, business and travel across the United Arab Emirates. Articles are written for general information and do not constitute legal, tax or financial advice.",
+    "locationLine": "Dubai · Abu Dhabi · Sharjah · Across all seven emirates",
+    "topicsHeading": "Topics",
+    "exploreHeading": "Explore",
+    "exploreLinks": [
+      {
+        "label": "All articles",
+        "href": "/blog"
+      },
+      {
+        "label": "Most read",
+        "href": "/blog?sort=popular"
+      },
+      {
+        "label": "About us",
+        "href": "/about"
+      },
+      {
+        "label": "Contact & inquiries",
+        "href": "/contact"
+      },
+      {
+        "label": "Privacy & editorial policy",
+        "href": "/privacy"
+      },
+      {
+        "label": "Terms of use",
+        "href": "/pages/terms"
+      }
+    ],
+    "showShareBar": true,
+    "shareTitle": "Khaleej Journal — Guides & Stories from the UAE",
+    "shareLabel": "Share site",
+    "copyrightText": "Khaleej Journal. Made for readers in the UAE.",
+    "showEditorLinks": true,
+    "cmsLinkLabel": "CMS",
+    "inboxLinkLabel": "Inbox"
+  }
+}
